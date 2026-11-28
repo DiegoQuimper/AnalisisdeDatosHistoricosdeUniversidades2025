@@ -5,6 +5,7 @@ Scripts/
 etc/
 share/
 pyvenv.cfg
+.venv/
 
 __pycache__/
 .ipynb_checkpoints/
