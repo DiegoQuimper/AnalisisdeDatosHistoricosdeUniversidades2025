@@ -1,0 +1,10 @@
+jupyterlab
+pandas
+numpy
+requests
+matplotlib
+bokeh
+pygwalker
+plotly
+kaleido
+scikit-learn
