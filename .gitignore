@@ -1,0 +1,13 @@
+# Entorno virtual de Python (no se sube a GitHub)
+Include/
+Lib/
+Scripts/
+etc/
+share/
+pyvenv.cfg
+
+__pycache__/
+.ipynb_checkpoints/
+
+# El informe de la wiki no se sube al repositorio
+wiki/Home.md

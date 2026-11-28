@@ -1,10 +1,8 @@
-jupyterlab
-pandas
+pandas>=2.0
 numpy
-requests
 matplotlib
-bokeh
+bokeh>=3.0
+plotly>=5.0
 pygwalker
-plotly
-kaleido
 scikit-learn
+jupyterlab

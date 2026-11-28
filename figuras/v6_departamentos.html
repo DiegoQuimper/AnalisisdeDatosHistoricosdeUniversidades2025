@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Ingresantes por departamento</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-3.10.2.min.js"></script>
+<script>
+Bokeh.set_log_level("info");
+</script>
+  </head>
+  <body>
+    <div id="aa10a6e6-db5f-486c-963d-89f2eb3b92ef" data-root-id="p1113" style="display: contents;"></div>
+  
+    <script type="application/json" id="ec18de24-b070-40fd-a183-4befd1a470a9">
+      {"e0251969-7901-4c8c-8e6d-25b3a61e8f67":{"version":"3.10.2","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"p1159","attributes":{"notifications":{"type":"object","name":"Notifications","id":"p1160"}}},"roots":[{"type":"object","name":"Figure","id":"p1113","attributes":{"width":950,"height":450,"x_range":{"type":"object","name":"FactorRange","id":"p1123","attributes":{"factors":["Lima","La Libertad","Arequipa","Lambayeque","Piura","Jun\u00edn","Cusco","\u00c1ncash","Ica","Tacna","Hu\u00e1nuco","Puno","San Mart\u00edn","Cajamarca","Callao","Loreto","Huancavelica","Apur\u00edmac","Ucayali","Ayacucho","Pasco","Amazonas","Madre de Dios","Moquegua","Tumbes"]}},"y_range":{"type":"object","name":"DataRange1d","id":"p1115","attributes":{"start":0}},"x_scale":{"type":"object","name":"CategoricalScale","id":"p1124"},"y_scale":{"type":"object","name":"LinearScale","id":"p1125"},"title":{"type":"object","name":"Title","id":"p1116","attributes":{"text":"Ingresantes por departamento del local de estudios \u2013 2025"}},"renderers":[{"type":"object","name":"GlyphRenderer","id":"p1146","attributes":{"name":"P\u00fablico","data_source":{"type":"object","name":"ColumnDataSource","id":"p1110","attributes":{"selected":{"type":"object","name":"Selection","id":"p1111","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1112"},"data":{"type":"map","entries":[["index",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/wXBCQJAIAAAsFFUruT+/0tt0KFHQMSAEQkZBRNmLFixoWJHw4ETF248ePHhB/KsMXdkAAAA"},"shape":[25],"dtype":"int32","order":"little"}],["departamento_filial",{"type":"ndarray","array":["Lima","La Libertad","Arequipa","Lambayeque","Piura","Jun\u00edn","Cusco","\u00c1ncash","Ica","Tacna","Hu\u00e1nuco","Puno","San Mart\u00edn","Cajamarca","Callao","Loreto","Huancavelica","Apur\u00edmac","Ucayali","Ayacucho","Pasco","Amazonas","Madre de Dios","Moquegua","Tumbes"],"shape":[25],"dtype":"object","order":"little"}],["P\u00fablico",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/wXBywmCAAAA0Adm/jKIEEFQPHlsh6Ax6tAAXTo4hydX6O5NaINwgXZwB99be9qS7swl53/ilrFWvGNeKDKGgmdNumdK+B55HLinjDGfkF9CH3GNmAOaHUvABiBTAUZkAAAA"},"shape":[25],"dtype":"int32","order":"little"}],["Privado",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/1XHsQqCQAAA0MdRclyjgiJEODrd1hr0B36CS43u7q2O4dZX2Pc1Sm97dXUQvuQ3zYNuZHryuXHuuWfihaXkdWJtGUpCIhXEgvnINfqzhb0/dhCBT2QAAAA="},"shape":[25],"dtype":"int32","order":"little"}],["total",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/wXBMQqCUAAA0Ad+EgdFnFqUcNKW6Agt3qClOWhrUOgSCd3BramhvQuER2jtEi29F65BPbO/0w38ep4944HblseGck3V8m2YVkQlryWngmNOnvFJeSdcYnYx5wVVYI74A53CVGhkAAAA"},"shape":[25],"dtype":"int32","order":"little"}]]}}},"view":{"type":"object","name":"CDSView","id":"p1147","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1148"}}},"glyph":{"type":"object","name":"VBar","id":"p1143","attributes":{"x":{"type":"field","field":"departamento_filial"},"width":{"type":"value","value":0.8},"bottom":{"type":"expr","expr":{"type":"object","name":"Stack","id":"p1139","attributes":{"fields":[]}}},"top":{"type":"expr","expr":{"type":"object","name":"Stack","id":"p1140","attributes":{"fields":["P\u00fablico"]}}},"line_color":{"type":"value","value":"#1f77b4"},"fill_color":{"type":"value","value":"#1f77b4"},"hatch_color":{"type":"value","value":"#1f77b4"}}},"nonselection_glyph":{"type":"object","name":"VBar","id":"p1144","attributes":{"x":{"type":"field","field":"departamento_filial"},"width":{"type":"value","value":0.8},"bottom":{"type":"expr","expr":{"id":"p1139"}},"top":{"type":"expr","expr":{"id":"p1140"}},"line_color":{"type":"value","value":"#1f77b4"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"value","value":"#1f77b4"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"value","value":"#1f77b4"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"VBar","id":"p1145","attributes":{"x":{"type":"field","field":"departamento_filial"},"width":{"type":"value","value":0.8},"bottom":{"type":"expr","expr":{"id":"p1139"}},"top":{"type":"expr","expr":{"id":"p1140"}},"line_color":{"type":"value","value":"#1f77b4"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"value","value":"#1f77b4"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"value","value":"#1f77b4"},"hatch_alpha":{"type":"value","value":0.2}}}}},{"type":"object","name":"GlyphRenderer","id":"p1154","attributes":{"name":"Privado","data_source":{"id":"p1110"},"view":{"type":"object","name":"CDSView","id":"p1155","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1156"}}},"glyph":{"type":"object","name":"VBar","id":"p1151","attributes":{"x":{"type":"field","field":"departamento_filial"},"width":{"type":"value","value":0.8},"bottom":{"type":"expr","expr":{"type":"object","name":"Stack","id":"p1141","attributes":{"fields":["P\u00fablico"]}}},"top":{"type":"expr","expr":{"type":"object","name":"Stack","id":"p1142","attributes":{"fields":["P\u00fablico","Privado"]}}},"line_color":{"type":"value","value":"#ff7f0e"},"fill_color":{"type":"value","value":"#ff7f0e"},"hatch_color":{"type":"value","value":"#ff7f0e"}}},"nonselection_glyph":{"type":"object","name":"VBar","id":"p1152","attributes":{"x":{"type":"field","field":"departamento_filial"},"width":{"type":"value","value":0.8},"bottom":{"type":"expr","expr":{"id":"p1141"}},"top":{"type":"expr","expr":{"id":"p1142"}},"line_color":{"type":"value","value":"#ff7f0e"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"value","value":"#ff7f0e"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"value","value":"#ff7f0e"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"VBar","id":"p1153","attributes":{"x":{"type":"field","field":"departamento_filial"},"width":{"type":"value","value":0.8},"bottom":{"type":"expr","expr":{"id":"p1141"}},"top":{"type":"expr","expr":{"id":"p1142"}},"line_color":{"type":"value","value":"#ff7f0e"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"value","value":"#ff7f0e"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"value","value":"#ff7f0e"},"hatch_alpha":{"type":"value","value":0.2}}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p1122","attributes":{"tools":[{"type":"object","name":"SaveTool","id":"p1136"},{"type":"object","name":"ResetTool","id":"p1137"},{"type":"object","name":"HoverTool","id":"p1138","attributes":{"renderers":"auto","tooltips":[["Departamento","@departamento_filial"],["Gesti\u00f3n","$name"],["Ingresantes","@$name{0,0}"],["Total","@total{0,0}"]],"sort_by":null}}]}},"left":[{"type":"object","name":"LinearAxis","id":"p1131","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1132","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"NumeralTickFormatter","id":"p1158"},"major_label_policy":{"type":"object","name":"AllLabels","id":"p1134"}}}],"below":[{"type":"object","name":"CategoricalAxis","id":"p1126","attributes":{"ticker":{"type":"object","name":"CategoricalTicker","id":"p1127"},"formatter":{"type":"object","name":"CategoricalTickFormatter","id":"p1128"},"major_label_orientation":1.0,"major_label_policy":{"type":"object","name":"AllLabels","id":"p1129"}}}],"center":[{"type":"object","name":"Grid","id":"p1130","attributes":{"axis":{"id":"p1126"}}},{"type":"object","name":"Grid","id":"p1135","attributes":{"dimension":1,"axis":{"id":"p1131"}}},{"type":"object","name":"Legend","id":"p1149","attributes":{"items":[{"type":"object","name":"LegendItem","id":"p1150","attributes":{"label":{"type":"value","value":"P\u00fablico"},"renderers":[{"id":"p1146"}]}},{"type":"object","name":"LegendItem","id":"p1157","attributes":{"label":{"type":"value","value":"Privado"},"renderers":[{"id":"p1154"}]}}]}}]}}]}}
+    </script>
+    <script>
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('ec18de24-b070-40fd-a183-4befd1a470a9').textContent;
+              const render_items = [{"docid":"e0251969-7901-4c8c-8e6d-25b3a61e8f67","roots":{"p1113":"aa10a6e6-db5f-486c-963d-89f2eb3b92ef"},"root_ids":["p1113"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>

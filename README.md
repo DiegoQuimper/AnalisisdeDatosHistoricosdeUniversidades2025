@@ -1,41 +1,31 @@
-# Oferta universitaria del Perú con datos abiertos de Sunedu (TUNI)
+# Oferta universitaria e ingresantes 2025 del Perú — TUNI.pe (Sunedu)
 
-Proyecto final del curso **Herramientas para IA**.
+Trabajo final del curso **Herramientas para IA** (Maestría en IA Aplicada): aplicación de análisis
+de datos e inteligencia artificial con librerías de software libre (pandas, SQLite, Matplotlib, Bokeh,
+Plotly, PyGWalker y scikit-learn) y herramientas colaborativas (Jupyter / Google Colab y GitHub).
 
-Se usan dos datasets oficiales de Sunedu (Plataforma Nacional de Datos Abiertos):
+- **Informe completo:** pestaña **Wiki** de este repositorio.
+- **Orden de ejecución:** `notebooks/01_crear_base_datos.ipynb` → `notebooks/02_analisis_visualizaciones_ia.ipynb`.
+- **Ejecutar en local:** `pip install -r requirements.txt` y luego `jupyter lab`.
+- **Ejecutar en Google Colab:** abre el notebook desde GitHub y escribe tu usuario en `USUARIO_GITHUB` (primera celda).
 
-- **Dataset 1 (CSV):** Licenciamiento Institucional.
-- **Dataset 2 (base de datos SQLite):** Programas de Universidades.
+## Contenido
 
-Se consultan con **Pandas**, se visualizan con **Matplotlib, Bokeh, PyGWalker y Plotly**
-y se agrupan universidades con **K-Means** (scikit-learn).
-
-El informe completo está en la **Wiki** del repositorio.
-
-## Archivos
-
-| Archivo | Qué es |
+| Ruta | Descripción |
 |---|---|
-| `data/licenciamiento_inicial.csv` | Dataset 1 inicial (CSV). |
-| `data/programas_inicial.csv` | Dataset 2 inicial (origen de la base de datos). |
-| `data/tuni.db` | Base de datos SQLite. |
-| `data/dataset_final.csv` | Dataset final: una fila por universidad. |
-| `sql/crear_bd.sql` | Crea las dos entidades, índices y vista. |
-| `sql/insertar_datos.sql` | Ingresa la información en las dos entidades. |
-| `sql/consultas.sql` | Consultas a las dos entidades. |
-| `sql/tuni_dump.sql` | Volcado completo de la base de datos. |
-| `utils_tuni.py` | Funciones comunes: descarga, limpieza y consultas. |
-| `crear_base_datos.ipynb` | Notebook que genera la base de datos. |
-| `analisis_tuni.ipynb` | Notebook de análisis, visualizaciones y K-Means. |
-| `img/` | Imágenes y gráficos interactivos (.html). |
-| `wiki/Home.md` | Texto de la wiki generado con los resultados. |
+| `data/raw/ingresante_2025.csv.zip` | Dataset inicial 1 (CSV): Ingresantes 2025, tal como lo publica TUNI.pe |
+| `data/raw/oferta_universitaria.csv.zip` | Dataset inicial 2: Oferta universitaria (origen de la base de datos) |
+| `sql/01_schema.sql` | Crea la base de datos (tablas, claves, restricciones, índices y vistas) |
+| `sql/02_inserts.sql` | Ingresa los datos (generado por el notebook 01) |
+| `sql/03_consultas.sql` | Consultas a la base de datos (ejecutadas con pandas en el notebook 02) |
+| `db/tuni.db` | Base de datos SQLite resultante |
+| `tuni_utils.py` | Funciones de lectura y clase `RepositorioTUNI` (métodos de acceso a las entidades) |
+| `notebooks/` | Notebook que genera la base de datos y notebook de análisis, visualizaciones e IA |
+| `data/final/dataset_final.csv` | Dataset final (ingresantes 2025 integrados con la base de datos) |
+| `data/final/perfil_instituciones_clusters.csv` | Resultado del modelo K-Means |
+| `figuras/` | Visualizaciones V1–V9 (PNG y HTML interactivos) |
+| `wiki/Home.md` | Copia del informe publicado en la wiki |
 
-## Cómo ejecutarlo
-
-```bash
-pip install -r requirements.txt
-jupyter lab
-```
-
-1. Ejecuta `crear_base_datos.ipynb`.
-2. Ejecuta `analisis_tuni.ipynb`.
+**Fuente de los datos:** Superintendencia Nacional de Educación Superior Universitaria (Sunedu),
+TUNI.pe – Base de datos (https://tuni.pe/datos). Archivos *2025 – Ingresante* y *Sin periodo – Oferta
+universitaria*, descargados el 27/11/2026.
