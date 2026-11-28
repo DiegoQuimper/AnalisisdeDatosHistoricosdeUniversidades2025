@@ -59,4 +59,4 @@ ejecuta todo. La primera celda clona el repositorio e instala las dependencias.
 | `figuras/` | Visualizaciones V1–V9: PNG (para la wiki) y HTML interactivos |
 
 Los notebooks regeneran todo lo anterior a partir de `data/raw/`, salvo las imágenes PNG de las
-visualizaciones interactivas V5–V9, que son capturas de los HTML.
+visualizaciones interactivas V5–V8, que son capturas de los HTML.
